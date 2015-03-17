@@ -7,5 +7,6 @@ This application is for use by developers who want to automate and industrialize
 The mechanics used in templating can manage 3 types of templates: HTML, Javascript, and (or java scala); it can automate code generation of Human Machine Interface and this until the controller layer. We will provide in samples an example of template for controller code generation.
 
 Contributors:
-M3lkior
+[M3lkior](https://github.com/M3lkior)
+ 
 
