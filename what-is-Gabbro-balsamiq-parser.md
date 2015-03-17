@@ -5,3 +5,7 @@ This program offers many opportunities, such as the generation of DTO classes fr
 This application is for use by developers who want to automate and industrialize the generation of web pages from the Balsamiq mockup tool. The evolution and creation of templates requires a basic knowledge of the Freemarker solution. Code generation with Gabbro is adapted to HTML5 Bootstrap framework, because the positions of each widget are recalculated in 12 th against the father container.
 
 The mechanics used in templating can manage 3 types of templates: HTML, Javascript, and (or java scala); it can automate code generation of Human Machine Interface and this until the controller layer. We will provide in samples an example of template for controller code generation.
+
+Contributors:
+M3lkior
+
