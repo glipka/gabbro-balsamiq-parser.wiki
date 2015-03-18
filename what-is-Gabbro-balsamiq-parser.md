@@ -9,6 +9,6 @@ The mechanics used in templating can manage 3 types of templates: HTML, Javascri
 Contributors:
 [M3lkior](https://github.com/M3lkior)
 [dombr7035](https://github.com/dombr7035)
-[slavogiez](https://github.com/slabogiez)
+[slavogiez](https://github.com/slavogiez)
  
 
